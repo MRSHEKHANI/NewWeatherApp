@@ -1,0 +1,50 @@
+/* src/styles/WeatherCard.css */
+.weather-card {
+  background-color: white;
+  border-radius: 8px;
+  padding: 1.2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-align: center;
+}
+
+.weather-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.weather-card h4 {
+  color: #2c3e50;
+  margin: 0 0 1rem;
+  font-size: 1.1rem;
+}
+
+.weather-card img {
+  width: 50px;
+  height: 50px;
+  margin: 0 auto;
+  display: block;
+}
+
+.temp-range {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin: 1rem 0;
+}
+
+.temp-max {
+  color: #e74c3c;
+  font-weight: bold;
+}
+
+.temp-min {
+  color: #3498db;
+  font-weight: bold;
+}
+
+.weather-card p {
+  color: #7f8c8d;
+  margin: 0;
+  font-size: 0.9rem;
+}

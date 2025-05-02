@@ -1,0 +1,76 @@
+/* src/styles/CurrentWeather.css */
+.current-weather {
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.weather-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.weather-header h2 {
+  color: #2c3e50;
+  margin: 0;
+  font-size: 1.8rem;
+}
+
+.weather-header p {
+  color: #7f8c8d;
+  margin: 0.5rem 0 0;
+}
+
+.weather-main {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.weather-temp {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.weather-temp img {
+  width: 80px;
+  height: 80px;
+}
+
+.weather-temp span {
+  font-size: 3rem;
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.weather-details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.weather-details p {
+  margin: 0;
+  color: #34495e;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 600px) {
+  .weather-main {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .weather-temp {
+    flex-direction: column;
+  }
+
+  .current-weather {
+    padding: 1.5rem;
+  }
+}
