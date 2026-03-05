@@ -7,7 +7,6 @@ export default function Forecast({ data }) {
   if (!data) return null;
   debugger;
   const dailyForecast = data.list.reduce((acc, item) => {
-    debugger;
     const date = new Date(item.dt * 1000).toLocaleDateString("en-US", {
       timeZone: "UTC",
     });
